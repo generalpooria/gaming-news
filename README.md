@@ -30,8 +30,8 @@ pip install selenium webdriver-manager
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/gamerant-news-scraper.git
-cd gamerant-news-scraper
+git clone https://github.com/generalpooria/gaming-news.git
+cd gaming-news
 ```
 
 2. Install dependencies:
